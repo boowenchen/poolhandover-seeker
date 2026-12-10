@@ -1,0 +1,112 @@
+{
+  "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/CAsEM11Y57qPesDMz5cNZx5WQnfX6VQFcHLFeBEksWVj",
+  "fetchedAt": "2026-12-09T15:39:22.608988+00:00",
+  "upstreamDate": "Wed, 09 Dec 2026 15:39:28 GMT",
+  "data": {
+    "id": "solana_CAsEM11Y57qPesDMz5cNZx5WQnfX6VQFcHLFeBEksWVj",
+    "type": "pool",
+    "attributes": {
+      "base_token_price_usd": "0.00002560946408",
+      "base_token_price_native_currency": "0.000000391390004075638",
+      "quote_token_price_usd": "64.2959707498",
+      "quote_token_price_native_currency": "1.0",
+      "base_token_price_quote_token": "0.0000003913900041",
+      "quote_token_price_base_token": "2554996.26864958",
+      "address": "CAsEM11Y57qPesDMz5cNZx5WQnfX6VQFcHLFeBEksWVj",
+      "name": "LIWO / SOL",
+      "pool_name": "LIWO / SOL",
+      "pool_fee_percentage": null,
+      "pool_created_at": "2026-12-04T09:24:45Z",
+      "fdv_usd": "25609.46408",
+      "market_cap_usd": null,
+      "price_change_percentage": {
+        "m5": "0",
+        "m15": "0",
+        "m30": "0",
+        "h1": "0",
+        "h6": "0",
+        "h24": "0"
+      },
+      "transactions": {
+        "m5": {
+          "buys": 0,
+          "sells": 0,
+          "buyers": 0,
+          "sellers": 0,
+          "unique_traders": 0
+        },
+        "m15": {
+          "buys": 0,
+          "sells": 0,
+          "buyers": 0,
+          "sellers": 0,
+          "unique_traders": 0
+        },
+        "m30": {
+          "buys": 0,
+          "sells": 0,
+          "buyers": 0,
+          "sellers": 0,
+          "unique_traders": 0
+        },
+        "h1": {
+          "buys": 0,
+          "sells": 0,
+          "buyers": 0,
+          "sellers": 0,
+          "unique_traders": 0
+        },
+        "h6": {
+          "buys": 0,
+          "sells": 0,
+          "buyers": 0,
+          "sellers": 0,
+          "unique_traders": 0
+        },
+        "h24": {
+          "buys": 0,
+          "sells": 0,
+          "buyers": 0,
+          "sellers": 0,
+          "unique_traders": 0
+        }
+      },
+      "volume_usd": {
+        "m5": "0.0",
+        "m15": "0.0",
+        "m30": "0.0",
+        "h1": "0.0",
+        "h6": "0.0",
+        "h24": "0.0"
+      },
+      "reserve_in_usd": "0.0",
+      "locked_liquidity_percentage": null,
+      "launchpad_details": {
+        "graduation_percentage": 100.0,
+        "completed": true,
+        "completed_at": "2026-12-04T16:00:24.000Z",
+        "migrated_destination_pool_address": "2Z9G1QrDk6dhgUdgAP7gPfK8FkdWfYb9rVn1WEE8GBCV"
+      }
+    },
+    "relationships": {
+      "base_token": {
+        "data": {
+          "id": "solana_ETbrpFUqjykqjwCBbHV5uu1dKzfzABJDj3zv4cJ1iEJf",
+          "type": "token"
+        }
+      },
+      "quote_token": {
+        "data": {
+          "id": "solana_So11111111111111111111111111111111111111112",
+          "type": "token"
+        }
+      },
+      "dex": {
+        "data": {
+          "id": "pump-fun",
+          "type": "dex"
+        }
+      }
+    }
+  }
+}

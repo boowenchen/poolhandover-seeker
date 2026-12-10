@@ -1,0 +1,106 @@
+{
+  "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/2Z9G1QrDk6dhgUdgAP7gPfK8FkdWfYb9rVn1WEE8GBCV",
+  "fetchedAt": "2026-12-09T15:39:22.248759+00:00",
+  "upstreamDate": "Wed, 09 Dec 2026 15:39:28 GMT",
+  "data": {
+    "id": "solana_2Z9G1QrDk6dhgUdgAP7gPfK8FkdWfYb9rVn1WEE8GBCV",
+    "type": "pool",
+    "attributes": {
+      "base_token_price_usd": "0.0000504529521317032929328232626221452448924132151726007238753691324",
+      "base_token_price_native_currency": "0.000000804523681270036",
+      "quote_token_price_usd": "62.634197052701979990472902918426723063921934418",
+      "quote_token_price_native_currency": "1.0",
+      "base_token_price_quote_token": "0.0000008045236813",
+      "quote_token_price_base_token": "1242971.49143128",
+      "address": "2Z9G1QrDk6dhgUdgAP7gPfK8FkdWfYb9rVn1WEE8GBCV",
+      "name": "LIWO / SOL",
+      "pool_name": "LIWO / SOL",
+      "pool_fee_percentage": null,
+      "pool_created_at": "2026-12-04T16:00:25Z",
+      "fdv_usd": "47996.6570364212",
+      "market_cap_usd": null,
+      "price_change_percentage": {
+        "m5": "0",
+        "m15": "0",
+        "m30": "0.084",
+        "h1": "-0.347",
+        "h6": "7.437",
+        "h24": "27.547"
+      },
+      "transactions": {
+        "m5": {
+          "buys": 0,
+          "sells": 0,
+          "buyers": 0,
+          "sellers": 0,
+          "unique_traders": 0
+        },
+        "m15": {
+          "buys": 4,
+          "sells": 2,
+          "buyers": 2,
+          "sellers": 1,
+          "unique_traders": 3
+        },
+        "m30": {
+          "buys": 5,
+          "sells": 3,
+          "buyers": 3,
+          "sellers": 2,
+          "unique_traders": 5
+        },
+        "h1": {
+          "buys": 9,
+          "sells": 7,
+          "buyers": 6,
+          "sellers": 5,
+          "unique_traders": 10
+        },
+        "h6": {
+          "buys": 226,
+          "sells": 218,
+          "buyers": 152,
+          "sellers": 147,
+          "unique_traders": 229
+        },
+        "h24": {
+          "buys": 287,
+          "sells": 275,
+          "buyers": 185,
+          "sellers": 176,
+          "unique_traders": 267
+        }
+      },
+      "volume_usd": {
+        "m5": "0.0",
+        "m15": "22.8187604149",
+        "m30": "33.519150685",
+        "h1": "156.8986344779",
+        "h6": "4073.1822275447",
+        "h24": "7125.5256785099"
+      },
+      "reserve_in_usd": "13887.9618",
+      "locked_liquidity_percentage": "99.9784487699068"
+    },
+    "relationships": {
+      "base_token": {
+        "data": {
+          "id": "solana_ETbrpFUqjykqjwCBbHV5uu1dKzfzABJDj3zv4cJ1iEJf",
+          "type": "token"
+        }
+      },
+      "quote_token": {
+        "data": {
+          "id": "solana_So11111111111111111111111111111111111111112",
+          "type": "token"
+        }
+      },
+      "dex": {
+        "data": {
+          "id": "pumpswap",
+          "type": "dex"
+        }
+      }
+    }
+  }
+}

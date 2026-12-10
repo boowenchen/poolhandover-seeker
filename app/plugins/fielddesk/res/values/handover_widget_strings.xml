@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="watch_widget_name">PoolHandover watch</string>
+    <string name="watch_widget_description">Tracked pool pair, shift decision and last observation time.</string>
+    <string name="watch_label">POOLHANDOVER</string>
+    <string name="watch_empty">Choose a pool pair</string>
+    <string name="watch_from">From  %1$s</string>
+    <string name="watch_to">To  %1$s</string>
+</resources>

@@ -1,0 +1,104 @@
+name: Build Android APK
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: 'GitHub Release tag (empty uploads an Actions artifact only)'
+        required: false
+        type: string
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    env:
+      EXPO_NO_TELEMETRY: '1'
+      EXPO_NO_DOTENV: '1'
+      EXPO_PUBLIC_API_URL: ${{ vars.EXPO_PUBLIC_API_URL }}
+      NODE_ENV: production
+      GRADLE_OPTS: -Dorg.gradle.internal.http.connectionTimeout=15000 -Dorg.gradle.internal.http.socketTimeout=15000
+      npm_config_fetch_timeout: '15000'
+      npm_config_fetch_retries: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: app/package-lock.json
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Verify market-data proxy
+        working-directory: backend
+        run: npm test
+      - name: Install and verify app
+        working-directory: app
+        run: |
+          npm ci --include=dev --no-audit
+          npm run typecheck
+          npm test
+          npm run prebuild:android
+      - name: Load release signing material
+        shell: bash
+        env:
+          STORED_KEY: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          STORED_PASS: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          STORED_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          STORED_KEY_PASS: ${{ secrets.ANDROID_KEY_PASSWORD }}
+        run: |
+          set -eu
+          umask 077
+          store="$RUNNER_TEMP/poolhandover.p12"
+          test -n "$STORED_KEY" && test -n "$STORED_PASS" && test -n "$STORED_ALIAS" && test -n "$STORED_KEY_PASS" || exit 1
+          printf '%s' "$STORED_KEY" | base64 -d > "$store"
+          alias="$STORED_ALIAS"
+          storepass="$STORED_PASS"
+          keypass="$STORED_KEY_PASS"
+          printf 'PH_STORE=%s\nPH_ALIAS=%s\nPH_STOREPASS=%s\nPH_KEYPASS=%s\n' \
+            "$store" "$alias" "$storepass" "$keypass" >> "$GITHUB_ENV"
+      - name: Compile signed release APK
+        working-directory: app/android
+        run: |
+          env "ORG_GRADLE_PROJECT_android.injected.signing.store.file=$PH_STORE" \
+              "ORG_GRADLE_PROJECT_android.injected.signing.store.password=$PH_STOREPASS" \
+              "ORG_GRADLE_PROJECT_android.injected.signing.key.alias=$PH_ALIAS" \
+              "ORG_GRADLE_PROJECT_android.injected.signing.key.password=$PH_KEYPASS" \
+              bash ./gradlew :app:assembleRelease -PreactNativeArchitectures=arm64-v8a,x86_64 --max-workers=2
+          mkdir -p "$GITHUB_WORKSPACE/dist"
+          cp app/build/outputs/apk/release/app-release.apk "$GITHUB_WORKSPACE/dist/PoolHandover.apk"
+          signer=$(find "$ANDROID_HOME/build-tools" -name apksigner | sort -V | tail -1)
+          "$signer" verify --verbose --print-certs "$GITHUB_WORKSPACE/dist/PoolHandover.apk"
+          expected=$(keytool -exportcert -keystore "$PH_STORE" -alias "$PH_ALIAS" -storepass:env PH_STOREPASS | sha256sum | cut -d' ' -f1)
+          actual=$("$signer" verify --print-certs "$GITHUB_WORKSPACE/dist/PoolHandover.apk" | sed -nE 's/^(V[2-4] Signer:|Signer #1) certificate SHA-256 digest: //p' | sort -u)
+          test "$expected" = "$actual"
+          test "$actual" = "$(cat ../scripts/release-cert.sha256)"
+          python3 "$GITHUB_WORKSPACE/scripts/verify-apk.py" "$GITHUB_WORKSPACE/dist/PoolHandover.apk"
+          cd "$GITHUB_WORKSPACE/dist"
+          sha256sum PoolHandover.apk > SHA256SUMS
+      - uses: actions/upload-artifact@v4
+        with:
+          name: PoolHandover-Android
+          path: dist/
+      - name: Attach signed APK to Release
+        if: startsWith(github.ref, 'refs/tags/') || inputs.tag != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ inputs.tag || github.ref_name }}
+        run: |
+          [[ "$TAG" =~ ^v[0-9A-Za-z][0-9A-Za-z._-]*$ ]] || exit 2
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" dist/* --clobber
+          else
+            gh release create "$TAG" dist/* --target "$GITHUB_SHA" --title "PoolHandover $TAG" --generate-notes
+          fi
+      - name: Remove runner signing material
+        if: always()
+        run: rm -f "$RUNNER_TEMP/poolhandover.p12"

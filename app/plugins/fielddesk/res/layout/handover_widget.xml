@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/watch_widget" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:gravity="center_vertical"
+    android:paddingLeft="14dp" android:paddingRight="14dp" android:paddingTop="6dp" android:paddingBottom="6dp"
+    android:background="@drawable/handover_widget_background">
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="@string/watch_label" android:textColor="#C2D7CF" android:letterSpacing="0.13"
+        android:includeFontPadding="false" android:textSize="10sp" android:textStyle="bold" />
+    <TextView android:id="@+id/watch_status" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="@string/watch_empty" android:textColor="#A6E7C4" android:textSize="18sp"
+        android:textStyle="bold" android:singleLine="true" android:ellipsize="end" />
+    <TextView android:id="@+id/watch_old" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:textColor="#FFFFFF" android:textSize="13sp" android:singleLine="true" android:ellipsize="end"
+        android:includeFontPadding="false" />
+    <TextView android:id="@+id/watch_next" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:textColor="#FFFFFF" android:textSize="13sp" android:singleLine="true" android:ellipsize="end"
+        android:includeFontPadding="false" />
+    <TextView android:id="@+id/watch_time" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="3dp" android:textColor="#C2D7CF" android:textSize="11sp"
+        android:fontFamily="sans-serif" android:singleLine="true" android:includeFontPadding="false" />
+</LinearLayout>

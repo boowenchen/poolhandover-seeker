@@ -1,0 +1,25 @@
+// Keep Windows Ninja's object paths within its filename limit. Each module has
+// an independent CMake cache. SDK/source paths keep their original drive letters.
+def staging = System.getenv('PH_CMAKE_STAGING')
+if (staging) {
+    allprojects { project ->
+        ['com.android.application', 'com.android.library'].each { pluginId ->
+            project.pluginManager.withPlugin(pluginId) {
+                def moduleId = Integer.toHexString(project.projectDir.absolutePath.hashCode())
+                project.android.externalNativeBuild.cmake.buildStagingDirectory = new File(staging, moduleId)
+                // Codegen targets have long directory names. Leave enough room
+                // for CMake to replace the source path with its hash.
+                def limit = pluginId == 'com.android.application' ? 240 : 160
+                project.android.defaultConfig.externalNativeBuild.cmake.arguments "-DCMAKE_OBJECT_PATH_MAX=${limit}"
+                // Strip the build machine's checkout path from __FILE__ strings in every native library.
+                def roots = [project.rootProject.projectDir.parentFile.parentFile.canonicalPath,
+                             project.rootProject.projectDir.parentFile.parentFile.absolutePath,
+                             System.getenv('PH_SOURCE_ROOT')].findAll { it }.collect { it.replace('\\', '/') }.unique()
+                roots.each { root ->
+                    project.android.defaultConfig.externalNativeBuild.cmake.cppFlags "-ffile-prefix-map=${root}=."
+                    project.android.defaultConfig.externalNativeBuild.cmake.cFlags "-ffile-prefix-map=${root}=."
+                }
+            }
+        }
+    }
+}

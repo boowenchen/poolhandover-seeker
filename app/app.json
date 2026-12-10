@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "PoolHandover",
+    "slug": "poolhandover",
+    "version": "1.2.0",
+    "orientation": "portrait",
+    "platforms": ["android"],
+    "icon": "./assets/icon.png",
+    "scheme": "poolhandover",
+    "android": {
+      "package": "app.poolhandover.mobile",
+      "versionCode": 3,
+      "adaptiveIcon": { "foregroundImage": "./assets/foreground.png", "backgroundColor": "#142B2A" },
+      "blockedPermissions": ["android.permission.SYSTEM_ALERT_WINDOW", "android.permission.RECORD_AUDIO", "android.permission.WRITE_EXTERNAL_STORAGE", "android.permission.READ_EXTERNAL_STORAGE"]
+    },
+    "plugins": ["./plugins/withAndroidNetwork.cjs", "./plugins/withHandoverAndroid.cjs"]
+  }
+}

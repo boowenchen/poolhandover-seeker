@@ -1,0 +1,110 @@
+{
+  "liwo-new": {
+    "trade": {
+      "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/2Z9G1QrDk6dhgUdgAP7gPfK8FkdWfYb9rVn1WEE8GBCV/trades",
+      "fetchedAt": "2026-12-09T15:40:33.988529+00:00",
+      "rows": [
+        {
+          "tx_hash": "rBA1XmhTYNt8qfdwk93RiewVWBakUZTXTzPQYhyT7NKLNkTLu3f4k7Do9ZGx5kREbLFDhuXRke5qCMvMqWzaQJV",
+          "block_timestamp": "2026-12-09T15:40:32Z",
+          "kind": "buy",
+          "from_token_address": "So11111111111111111111111111111111111111112",
+          "to_token_address": "ETbrpFUqjykqjwCBbHV5uu1dKzfzABJDj3zv4cJ1iEJf",
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "4arjRe1gB3aw6cCyM5RAcr4YbRsbAtBswdcU91Fee8kBFwX7EuZE7rM8vYopqUavQyVxXSKFgfqhyfToASyYYsse",
+          "block_timestamp": "2026-12-09T15:29:04Z",
+          "kind": "buy",
+          "from_token_address": "So11111111111111111111111111111111111111112",
+          "to_token_address": "ETbrpFUqjykqjwCBbHV5uu1dKzfzABJDj3zv4cJ1iEJf",
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "4arjRe1gB3aw6cCyM5RAcr4YbRsbAtBswdcU91Fee8kBFwX7EuZE7rM8vYopqUavQyVxXSKFgfqhyfToASyYYsse",
+          "block_timestamp": "2026-12-09T15:29:04Z",
+          "kind": "buy",
+          "from_token_address": "So11111111111111111111111111111111111111112",
+          "to_token_address": "ETbrpFUqjykqjwCBbHV5uu1dKzfzABJDj3zv4cJ1iEJf",
+          "is_anomalous": false
+        }
+      ]
+    },
+    "minute": {
+      "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/2Z9G1QrDk6dhgUdgAP7gPfK8FkdWfYb9rVn1WEE8GBCV/ohlcv/minute?aggregate=1&before_timestamp=1796830762&limit=5",
+      "fetchedAt": "2026-12-09T15:42:08.047290+00:00",
+      "rows": [
+        [
+          1796830140,
+          4.9782397430479665e-05,
+          5.0552402071350714e-05,
+          4.971900681530862e-05,
+          5.0552402071350714e-05,
+          22.81876041494408
+        ],
+        [
+          1796829360,
+          5.0795246861297894e-05,
+          5.0795246861297894e-05,
+          4.9782397430479665e-05,
+          4.9782397430479665e-05,
+          10.700390270063826
+        ],
+        [
+          1796827620,
+          5.0075139831413834e-05,
+          5.0847283124852945e-05,
+          5.003370289851176e-05,
+          5.0795246861297894e-05,
+          23.879490346931405
+        ],
+        [
+          1796826960,
+          5.083543816611101e-05,
+          5.083543816611101e-05,
+          4.999774150081074e-05,
+          5.0075139831413834e-05,
+          99.49999344592646
+        ],
+        [
+          1796826660,
+          5.146317748062833e-05,
+          5.1561736250359415e-05,
+          5.07177353192506e-05,
+          5.083543816611101e-05,
+          23.374793290451542
+        ]
+      ]
+    }
+  },
+  "liwo-old": {
+    "trade": {
+      "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/CAsEM11Y57qPesDMz5cNZx5WQnfX6VQFcHLFeBEksWVj/trades",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    "minute": {
+      "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/CAsEM11Y57qPesDMz5cNZx5WQnfX6VQFcHLFeBEksWVj/ohlcv/minute?aggregate=1&limit=5",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  },
+  "ubf-a": {
+    "trade": {
+      "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/J7A6wcRiXyA2CDmL9M4xV4NCyARwUuPtWnVGNaToJyZh/trades",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    "minute": {
+      "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/J7A6wcRiXyA2CDmL9M4xV4NCyARwUuPtWnVGNaToJyZh/ohlcv/minute?aggregate=1&limit=5",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  },
+  "ubf-b": {
+    "trade": {
+      "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/6AwiVfbCrPLjSwGeFm4ACRbbHAf1nbXNVTssbk6yChFk/trades",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    "minute": {
+      "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/6AwiVfbCrPLjSwGeFm4ACRbbHAf1nbXNVTssbk6yChFk/ohlcv/minute?aggregate=1&limit=5",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  }
+}

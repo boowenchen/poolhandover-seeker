@@ -1,0 +1,151 @@
+1
+00:00:00,420 --> 00:00:03,252
+CoinGecko's pool record names this destination
+pool.
+
+2
+00:00:03,495 --> 00:00:05,402
+Here it is in the completed LIWO curve.
+
+3
+00:00:05,645 --> 00:00:08,478
+The address matches the incoming pool on
+PumpSwap.
+
+4
+00:00:09,420 --> 00:00:13,452
+A shift operator shares two Solana pool addresses
+into PoolHandover.
+
+5
+00:00:13,695 --> 00:00:17,165
+In this captured hour, the old curve recorded zero
+trades.
+
+6
+00:00:17,408 --> 00:00:19,515
+The incoming venue recorded sixteen.
+
+7
+00:00:19,758 --> 00:00:23,303
+A finalized mainnet transaction confirms the pool
+and mint.
+
+8
+00:00:24,260 --> 00:00:25,842
+Now look at these two markets.
+
+9
+00:00:26,085 --> 00:00:29,755
+Both tokens use the ticker U B F, but their mint
+addresses differ.
+
+10
+00:00:29,998 --> 00:00:31,042
+That blocks signing.
+
+11
+00:00:31,285 --> 00:00:34,680
+With BONK, the mints match and both venues are
+still trading.
+
+12
+00:00:34,922 --> 00:00:36,805
+The next shift has to watch both.
+
+13
+00:00:37,780 --> 00:00:41,900
+Back on the confirmed pair, the operator opens
+the wallet and declines.
+
+14
+00:00:42,142 --> 00:00:43,538
+The journal stays empty.
+
+15
+00:00:44,540 --> 00:00:46,810
+This time the operator approves the message.
+
+16
+00:00:47,052 --> 00:00:48,710
+Market data comes from mainnet.
+
+17
+00:00:48,952 --> 00:00:52,920
+The wallet signs off-chain in a devnet session, so
+the handover costs no
+
+18
+00:00:52,940 --> 00:00:53,635
+SOL.
+
+19
+00:00:53,878 --> 00:00:57,472
+Both addresses and the decision travel together in
+the signed receipt.
+
+20
+00:00:58,460 --> 00:01:01,630
+The receiving operator opens the receipt in
+airplane mode.
+
+21
+00:01:01,872 --> 00:01:05,892
+The phone verifies the original signature locally
+and shows who signed,
+
+22
+00:01:06,148 --> 00:01:08,705
+what they observed, and when the receipt expires.
+
+23
+00:01:09,700 --> 00:01:12,508
+Watch the last character of the incoming pool
+address.
+
+24
+00:01:12,750 --> 00:01:15,420
+Change V to W, then try the same signature.
+
+25
+00:01:15,662 --> 00:01:17,182
+The phone rejects the edit.
+
+26
+00:01:17,425 --> 00:01:19,495
+The authentic receipt stays in the journal.
+
+27
+00:01:20,460 --> 00:01:22,305
+The old pool just traded again.
+
+28
+00:01:22,548 --> 00:01:26,265
+Android flags the change, and the journal keeps
+the earlier receipt as
+
+29
+00:01:26,285 --> 00:01:27,143
+superseded.
+
+30
+00:01:27,385 --> 00:01:30,518
+The next shift can sign a hold while it watches
+both pools.
+
+31
+00:01:31,500 --> 00:01:35,143
+The optional Seeker badge checks a signed
+challenge and finalized mainnet
+
+32
+00:01:35,163 --> 00:01:35,820
+holdings.
+
+33
+00:01:36,063 --> 00:01:38,608
+This wallet holds no Seeker Genesis Token.
+
+34
+00:01:38,850 --> 00:01:40,533
+It can still hand over a shift.

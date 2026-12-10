@@ -1,0 +1,305 @@
+{
+  "apk": {
+    "bytes": 62436645,
+    "sha256": "13d089380181196ddffcf074bd0030c44c8fb7a502d747dfb94a523f42c171cc",
+    "verification": [
+      "PASS: ACTION_SEND text/plain, AppWidget provider and layout, arm64-v8a + x86_64, offline Hermes, credential checks, APK v2 signature",
+      "Signer SHA-256 e7e10ea85ec2702dd7c3b61cedfffec87764749c96f443aef3d9e098214eec23",
+      "APK SHA-256 13d089380181196ddffcf074bd0030c44c8fb7a502d747dfb94a523f42c171cc"
+    ]
+  },
+  "android": {
+    "api": 30,
+    "avd": "Desk",
+    "sdkABI": "x86_64",
+    "walletAPKsha256": "550055426683c88aac246bef442bc8a37fe4986dca0b1ef475337dd7be6746e9"
+  },
+  "tests": {
+    "app": 26,
+    "backend": 10
+  },
+  "deviceEvents": [
+    {
+      "utc": "2026-12-09T17:20:20Z",
+      "event": "radio enabled",
+      "wifi": "1"
+    },
+    {
+      "utc": "2026-12-09T17:20:44Z",
+      "event": "clean install A",
+      "apkSha256": "13d089380181196ddffcf074bd0030c44c8fb7a502d747dfb94a523f42c171cc"
+    },
+    {
+      "utc": "2026-12-09T17:22:14Z",
+      "event": "warm mint share",
+      "videoSeconds": 36.02
+    },
+    {
+      "utc": "2026-12-09T17:22:51Z",
+      "event": "A-decline wallet declined",
+      "videoSeconds": 32.76
+    },
+    {
+      "utc": "2026-12-09T17:23:01Z",
+      "event": "A empty after decline",
+      "videoSeconds": 39.53
+    },
+    {
+      "utc": "2026-12-09T17:23:36Z",
+      "event": "A-approve signature verified",
+      "videoSeconds": 30.66
+    },
+    {
+      "utc": "2026-12-09T17:23:59Z",
+      "event": "exported a",
+      "signer": "BGUNoDH1234BMpaEfspyfrYs7ES98i2NTSKftSCTPzc6",
+      "sha256": "dba3d0919eb80c09b6bb6b96f4fd5b106c7d0eda61fa9ff438364fbcb9a874c1",
+      "videoSeconds": 53.68
+    },
+    {
+      "utc": "2026-12-09T17:24:03Z",
+      "event": "airplane mode",
+      "wifi": "0",
+      "videoSeconds": 3.24
+    },
+    {
+      "utc": "2026-12-09T17:24:12Z",
+      "event": "Android flight settings displayed",
+      "airplaneMode": 1,
+      "wifi": 0,
+      "adbReverse": "",
+      "videoSeconds": 9.35
+    },
+    {
+      "utc": "2026-12-09T17:24:25Z",
+      "event": "clean install B",
+      "apkSha256": "13d089380181196ddffcf074bd0030c44c8fb7a502d747dfb94a523f42c171cc",
+      "videoSeconds": 21.99
+    },
+    {
+      "utc": "2026-12-09T17:24:50Z",
+      "event": "B accepted A offline",
+      "signer": "BGUNoDH1234BMpaEfspyfrYs7ES98i2NTSKftSCTPzc6",
+      "videoSeconds": 9.9
+    },
+    {
+      "utc": "2026-12-09T17:25:00Z",
+      "event": "B rejected one altered character offline",
+      "videoSeconds": 8.55
+    },
+    {
+      "utc": "2026-12-09T17:25:33Z",
+      "event": "widget reopened same BONK pair",
+      "videoSeconds": 28.81
+    },
+    {
+      "utc": "2026-12-09T17:26:09Z",
+      "event": "failed refresh held issuance",
+      "videoSeconds": 32.21
+    },
+    {
+      "utc": "2026-12-09T17:26:12Z",
+      "event": "radio enabled",
+      "wifi": "1",
+      "videoSeconds": 1.94
+    },
+    {
+      "utc": "2026-12-09T17:26:38Z",
+      "event": "B-decline wallet declined",
+      "videoSeconds": 24.95
+    },
+    {
+      "utc": "2026-12-09T17:26:41Z",
+      "event": "B journal unchanged after refusal",
+      "videoSeconds": 28.69
+    },
+    {
+      "utc": "2026-12-09T17:27:11Z",
+      "event": "B-approve signature verified",
+      "videoSeconds": 25.54
+    },
+    {
+      "utc": "2026-12-09T17:27:32Z",
+      "event": "exported b",
+      "signer": "C4rV2DoasscsES3Z5qnVSqzdCc23vVZXQ7ipEmvCGoU3",
+      "sha256": "bfca008b6cbc6e3fdd1585ba303968a91f6063a9d230bbb14fb4724d2751a32c",
+      "videoSeconds": 46.4
+    },
+    {
+      "utc": "2026-12-09T17:27:35Z",
+      "event": "airplane mode",
+      "wifi": "0",
+      "videoSeconds": 1.83
+    },
+    {
+      "utc": "2026-12-09T17:27:48Z",
+      "event": "B verified independent B receipt offline",
+      "videoSeconds": 12.23
+    },
+    {
+      "utc": "2026-12-09T17:27:52Z",
+      "event": "radio enabled",
+      "wifi": "1",
+      "videoSeconds": 2.5
+    },
+    {
+      "utc": "2026-12-09T17:28:15Z",
+      "event": "public HTTPS refresh",
+      "videoSeconds": 26.23
+    },
+    {
+      "utc": "2026-12-09T17:28:20Z",
+      "event": "airplane mode",
+      "wifi": "0",
+      "videoSeconds": 30.66
+    },
+    {
+      "utc": "2026-12-09T17:28:23Z",
+      "event": "live label fell back on Android network loss without refresh",
+      "videoSeconds": 33.94
+    },
+    {
+      "utc": "2026-12-09T17:28:26Z",
+      "event": "radio enabled",
+      "wifi": "1",
+      "videoSeconds": 37.08
+    },
+    {
+      "utc": "2026-12-09T17:29:43Z",
+      "event": "live non-holder mainnet check",
+      "result": "Holdings at slot 479480943 \u00b7 2026-12-09 17:29:21 UTC",
+      "videoSeconds": 65.42
+    },
+    {
+      "utc": "2026-12-09T17:29:46Z",
+      "event": "airplane mode",
+      "wifi": "0"
+    },
+    {
+      "utc": "2026-12-09T17:30:04Z",
+      "event": "widget status verified CONFIRMED"
+    },
+    {
+      "utc": "2026-12-09T17:30:24Z",
+      "event": "widget status verified DIFFERENT_MINT"
+    },
+    {
+      "utc": "2026-12-09T17:30:40Z",
+      "event": "widget status verified SPLIT_ACTIVE"
+    },
+    {
+      "utc": "2026-12-09T17:30:43Z",
+      "event": "unlisted mint prefilled on comparison screen"
+    },
+    {
+      "utc": "2026-12-09T17:31:30Z",
+      "event": "outbound system JSON verified offline"
+    },
+    {
+      "utc": "2026-12-09T17:31:43Z",
+      "event": "B rejected one altered timestamp digit offline"
+    }
+  ],
+  "authenticReceipts": [
+    {
+      "file": "operator-a.json",
+      "signer": "BGUNoDH1234BMpaEfspyfrYs7ES98i2NTSKftSCTPzc6",
+      "issuedAt": "2026-12-09T17:23:22.114Z",
+      "expiresAt": "2026-12-09T17:53:22.114Z",
+      "sha256": "dba3d0919eb80c09b6bb6b96f4fd5b106c7d0eda61fa9ff438364fbcb9a874c1"
+    },
+    {
+      "file": "operator-b.json",
+      "signer": "C4rV2DoasscsES3Z5qnVSqzdCc23vVZXQ7ipEmvCGoU3",
+      "issuedAt": "2026-12-09T17:26:58.526Z",
+      "expiresAt": "2026-12-09T17:56:58.526Z",
+      "sha256": "bfca008b6cbc6e3fdd1585ba303968a91f6063a9d230bbb14fb4724d2751a32c"
+    }
+  ],
+  "alteredBytes": 1,
+  "tamperControls": [
+    {
+      "file": "tampered-one-character.json",
+      "alteredBytes": 1,
+      "field": "payload.nextPool"
+    },
+    {
+      "file": "tampered-timestamp.json",
+      "alteredBytes": 1,
+      "field": "payload.issuedAt"
+    }
+  ],
+  "liveBackendOnEmulator": true,
+  "freshSgtNegativeOnEmulator": true,
+  "movie": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "25/1",
+        "tags": {
+          "language": "und"
+        }
+      },
+      {
+        "codec_name": "aac",
+        "r_frame_rate": "0/0",
+        "tags": {
+          "language": "eng"
+        }
+      },
+      {
+        "codec_name": "mov_text",
+        "r_frame_rate": "0/0",
+        "tags": {
+          "language": "eng"
+        }
+      }
+    ],
+    "format": {
+      "duration": "131.000000",
+      "size": "4708611"
+    },
+    "sha256": "4bec06ae1646ad7c0ea054ce5ff8162b9311b3b27f492326c0adc7d004a15ba0"
+  },
+  "listingAssets": {
+    "docs/screenshots/01-comparison.png": [
+      1080,
+      1920
+    ],
+    "docs/screenshots/02-mint-mismatch.png": [
+      1080,
+      1920
+    ],
+    "docs/screenshots/03-receipt-review.png": [
+      1080,
+      1920
+    ],
+    "docs/screenshots/04-journal.png": [
+      1080,
+      1920
+    ],
+    "docs/store/banner.png": [
+      1200,
+      600
+    ],
+    "docs/store/icon.png": [
+      512,
+      512
+    ]
+  },
+  "cleanup": {
+    "verifiedUtc": "2026-12-09T17:33:31Z",
+    "emulator": "Desk / emulator-5584",
+    "emulatorProcessExited": true,
+    "releasedTcpPorts": [
+      5041,
+      5584,
+      5585
+    ],
+    "workspaceDriveReleased": "R:"
+  }
+}

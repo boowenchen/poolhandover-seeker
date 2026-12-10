@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:minWidth="230dp"
+    android:minHeight="116dp"
+    android:targetCellWidth="4"
+    android:targetCellHeight="2"
+    android:updatePeriodMillis="0"
+    android:initialLayout="@layout/handover_widget"
+    android:previewLayout="@layout/handover_widget"
+    android:description="@string/watch_widget_description"
+    android:resizeMode="horizontal"
+    android:widgetCategory="home_screen" />
