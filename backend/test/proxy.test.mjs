@@ -19,7 +19,7 @@ test('four market routes preserve upstream documents and use only the public Sol
   const handler = createProxy({ fetchImpl: async (url, init) => {
     seen.push(url);
     assert.deepEqual(init.headers, { Accept: 'application/json' });
-    assert.equal(init.redirect, 'error');
+    assert.equal(init.redirect, 'manual');
     assert.ok(init.signal instanceof AbortSignal);
     return good();
   } });

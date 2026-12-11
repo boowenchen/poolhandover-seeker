@@ -64,7 +64,7 @@ export function createProxy({ apiKey = '', fetchImpl = fetch, now = Date.now,
     const { base, header } = PROVIDERS[provider];
     const headers = { Accept: 'application/json' };
     if (header) headers[header] = key;
-    return fetchImpl(base + NETWORK + route, { headers, signal, redirect: 'error' });
+    return fetchImpl(base + NETWORK + route, { headers, signal, redirect: 'manual' });
   }
 
   async function load(route) {

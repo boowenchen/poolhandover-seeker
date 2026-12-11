@@ -2,7 +2,7 @@
 
 PoolHandover reads public mainnet market data and signs off-chain messages through a devnet wallet session, so operators need no SOL and pay no transaction fee. Share two pool addresses, decide whether trading has moved, and give the next operator an independently verifiable receipt. The receiver can check the original two pools, observation time and signer in airplane mode.
 
-[Download the signed APK](dist/PoolHandover.apk) · [SHA-256](dist/SHA256SUMS) · [Watch the English demo](docs/demo/PoolHandover.mp4) · [Demo transcript](DEMO-SCRIPT.md)
+[Download the signed APK (v1.2.0)](https://github.com/boowenchen/poolhandover-seeker/releases/download/v1.2.0/PoolHandover.apk) · [SHA-256](https://github.com/boowenchen/poolhandover-seeker/releases/download/v1.2.0/SHA256SUMS) · [Watch the English demo (MP4)](https://github.com/boowenchen/poolhandover-seeker/releases/download/v1.2.0/PoolHandover.mp4) · [Live CoinGecko Proxy Worker](https://poolhandover-api.sidecoo-b20-guard-worker.workers.dev/pools/2Z9G1QrDk6dhgUdgAP7gPfK8FkdWfYb9rVn1WEE8GBCV) · [Demo transcript](DEMO-SCRIPT.md)
 
 ## Try it on Android
 
@@ -10,7 +10,7 @@ Install the APK on Android 7.0 or later. The review build supports arm64 and x86
 
 ```sh
 npx --yes solana-mobile@0.6.0 device install fakewallet
-adb install dist/PoolHandover.apk
+adb install PoolHandover.apk
 ```
 
 1. Share the following text from another app. Choose **PoolHandover** in the system chooser. The first address is the outgoing LIWO curve, the second is its incoming PumpSwap pool. A single mint also opens the comparison. For an unfamiliar mint the app fills the tracker and looks up its venues.
@@ -51,7 +51,7 @@ adb shell am start -a android.intent.action.SEND -t text/plain -p app.poolhandov
 
 The app reads `EXPO_PUBLIC_API_URL` at build time. Set it to your deployed HTTPS Worker origin, or enter the origin in **Cases → Market data backend**. With a blank origin the archive opens immediately, and requested live reads use the public GeckoTerminal HTTPS API. The market screen attributes CoinGecko and distinguishes the capture time from trade and candle times. [Environment example](.env.example)
 
-The Worker and Node backend share four read routes. `/tokens/{mint}/pools` lists venues. `/pools/{pool}` provides token identity, launchpad destination and hourly activity. `/pools/{pool}/trades` checks trade direction. `/pools/{pool}/ohlcv/minute` provides the last closed minute. Your CoinGecko Demo or Analyst key belongs on the server. The unkeyed server reads GeckoTerminal. A configured server failure is surfaced to the operator. [Worker](backend/worker.mjs) · [CoinGecko pool documentation](https://docs.coingecko.com/reference/pool-address)
+The Worker and Node backend share four read routes backed by CoinGecko’s Solana on-chain API (deployed live at `https://poolhandover-api.sidecoo-b20-guard-worker.workers.dev`, verified HTTP 200 on all four routes at `2026-12-11T14:14:04Z` with `"source":"coingecko-demo"` and `"attribution":"Powered by CoinGecko"`). `/tokens/{mint}/pools` lists venues. `/pools/{pool}` provides token identity, launchpad destination and hourly activity. `/pools/{pool}/trades` checks trade direction. `/pools/{pool}/ohlcv/minute` provides the last closed minute. Your CoinGecko Demo or Analyst key belongs on the server (`wrangler secret put COINGECKO_API_KEY`). The unkeyed server reads GeckoTerminal. A configured server failure is surfaced to the operator. [Live LIWO pool read](https://poolhandover-api.sidecoo-b20-guard-worker.workers.dev/pools/2Z9G1QrDk6dhgUdgAP7gPfK8FkdWfYb9rVn1WEE8GBCV) · [Worker](backend/worker.mjs) · [CoinGecko pool documentation](https://docs.coingecko.com/reference/pool-address)
 
 All six pool observations and the expected results of three single-field changes are included. A separate LIWO trade matches the incoming pool and mint at finalized mainnet slot **479450997**. [Replay the market evidence](docs/evidence/pool-cases.md)
 
